@@ -1,3 +1,3 @@
 Welcome to the AcornTeamProject wiki!
 
-We will make this for our portpolio thx
+We will make this for our portfolio thx
